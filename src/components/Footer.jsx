@@ -11,6 +11,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { TURF_INFO } from '../data/mockData';
+import BrandLogo from './BrandLogo';
 import '../styles/navbar.css';
 
 export default function Footer() {
@@ -19,12 +20,8 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div>
-            <Link to="/" className="brand-logo">
-              <span className="brand-mark">RK</span>
-              <span className="brand-text">
-                <span className="brand-name">RK TURF</span>
-                <span className="brand-sub">24/7 Cricket &amp; Football</span>
-              </span>
+            <Link to="/" aria-label="RK Turf Home">
+              <BrandLogo subtitle="24/7 Cricket & Football" />
             </Link>
             <p className="footer-desc">
               Professional floodlit artificial turf arena built for high-intensity Cricket and

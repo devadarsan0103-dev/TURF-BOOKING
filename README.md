@@ -54,12 +54,14 @@ rk-turf/
     │       ├── gallery-1.jpg
     │       ├── gallery-2.jpg
     │       ├── gallery-3.jpg
-    │       └── hero-turf.jpg
+    │       ├── hero-turf.jpg
+    │       └── rk-turf-logo.png
     ├── components/
     │   ├── AdminSidebar.jsx
     │   ├── BookingForm.jsx
     │   ├── BookingSummary.jsx
     │   ├── BookingTable.jsx
+    │   ├── BrandLogo.jsx
     │   ├── ConfirmModal.jsx
     │   ├── DashboardCard.jsx
     │   ├── FacilityCard.jsx

@@ -14,6 +14,7 @@ import {
   XCircle,
 } from 'lucide-react';
 import { useTurf } from '../context/TurfContext';
+import BrandLogo from './BrandLogo';
 
 export default function AdminSidebar({ activeTab, onSelectTab, mobileOpen, onCloseMobile }) {
   const { bookings, logoutAdmin } = useTurf();
@@ -56,14 +57,8 @@ export default function AdminSidebar({ activeTab, onSelectTab, mobileOpen, onClo
 
       <aside className={`admin-sidebar ${mobileOpen ? 'open' : ''}`} aria-label="Admin Navigation">
         <div className="admin-sidebar-header">
-          <Link to="/" className="brand-logo" onClick={onCloseMobile}>
-            <span className="brand-mark">RK</span>
-            <span className="brand-text">
-              <span className="brand-name" style={{ fontSize: '1.25rem' }}>
-                RK TURF
-              </span>
-              <span className="brand-sub">Owner Panel</span>
-            </span>
+          <Link to="/" onClick={onCloseMobile} aria-label="RK Turf Home">
+            <BrandLogo subtitle="Owner Panel" compact />
           </Link>
 
           <button

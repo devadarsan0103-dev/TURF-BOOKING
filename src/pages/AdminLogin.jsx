@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { ArrowLeft, KeyRound, Lock, ShieldCheck, User } from 'lucide-react';
 import { useTurf } from '../context/TurfContext';
+import BrandLogo from '../components/BrandLogo';
 import '../styles/dashboard.css';
 
 export default function AdminLogin() {
@@ -39,13 +40,7 @@ export default function AdminLogin() {
       <div className="admin-login-card">
         <div style={{ textAlign: 'center', marginBottom: '1.75rem' }}>
           <div style={{ display: 'inline-flex', marginBottom: '1rem' }}>
-            <span className="brand-logo">
-              <span className="brand-mark">RK</span>
-              <span className="brand-text" style={{ textAlign: 'left' }}>
-                <span className="brand-name">RK TURF</span>
-                <span className="brand-sub">Owner Portal</span>
-              </span>
-            </span>
+            <BrandLogo subtitle="Owner Portal" />
           </div>
           <h1 className="display-title" style={{ fontSize: '2rem', marginBottom: '0.35rem' }}>
             Admin Sign In

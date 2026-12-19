@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, ShieldCheck, X, CalendarCheck } from 'lucide-react';
+import BrandLogo from './BrandLogo';
 import '../styles/navbar.css';
 
 export default function Navbar() {
@@ -36,12 +37,8 @@ export default function Navbar() {
   return (
     <header className={`navbar ${scrolled ? 'scrolled' : ''}`}>
       <div className="container navbar-inner">
-        <Link to="/" className="brand-logo" aria-label="RK Turf Home">
-          <span className="brand-mark">RK</span>
-          <span className="brand-text">
-            <span className="brand-name">RK TURF</span>
-            <span className="brand-sub">24/7 Sports Arena</span>
-          </span>
+        <Link to="/" aria-label="RK Turf Home">
+          <BrandLogo subtitle="24/7 Sports Arena" />
         </Link>
 
         <nav aria-label="Primary Navigation">

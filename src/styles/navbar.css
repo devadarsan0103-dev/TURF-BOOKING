@@ -24,22 +24,37 @@
 .brand-logo {
   display: inline-flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.72rem;
 }
 
-.brand-mark {
-  width: 40px;
-  height: 40px;
+.brand-emblem-box {
+  height: 44px;
+  padding: 4px 9px;
   border-radius: 10px;
-  background: linear-gradient(135deg, var(--accent) 0%, #7ec91c 100%);
-  color: #080d0a;
-  display: grid;
-  place-items: center;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 1.25rem;
-  letter-spacing: 0.04em;
-  box-shadow: 0 4px 16px rgba(183, 243, 75, 0.28);
+  background: #ffffff;
+  border: 1.5px solid var(--accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(183, 243, 75, 0.22);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.brand-emblem-box.compact {
+  height: 38px;
+  padding: 3px 7px;
+}
+
+.brand-logo:hover .brand-emblem-box {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(183, 243, 75, 0.34);
+}
+
+.brand-emblem-img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .brand-text {
